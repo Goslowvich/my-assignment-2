@@ -1,0 +1,15 @@
+ <style>
+        /* Custom font import (Inter is standard for modern web design) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* Light background for contrast */
+        }
+        /* Custom accent color to represent the Institute's professional focus */
+        .primary-color {
+            background-color: #0d47a1; /* Deep Blue */
+        }
+        .text-primary-color {
+            color: #0d47a1;
+        }
+    </style>
